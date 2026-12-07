@@ -1,67 +1,32 @@
-# Hi, I'm Vishu Sohi! 👋
+# Hi, I'm Vishu Sohi 👋
 
-### Computer Science Student | Data Analytics • Machine Learning • Software Development
+**Applied Computer Science student at Acadia University** interested in software development, data engineering, analytics, and applied AI.
 
-## 💫 About Me
+I build projects to understand how real systems work: from API ingestion and SQL transformations to full-stack applications, automated testing, and cloud deployment. I'm seeking **internship and co-op opportunities in Canada** across **software engineering, data engineering, data analytics / BI, and business technology**.
 
-I'm a **Computer Science student** interested in **Data Analytics, Machine Learning, Software Development, and Cloud Technologies**. I enjoy learning new tools, strengthening my analytical and problem-solving abilities, and applying technical knowledge to practical challenges.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vishusohi/)
+[![Portfolio Repository](https://img.shields.io/badge/Portfolio-Projects-24292F?logo=github&logoColor=white)](https://github.com/vishusinghsohi?tab=repositories)
 
-I'm building my skills in **Python, SQL, PostgreSQL, Power BI, scikit-learn, Streamlit, and Snowflake**, with a focus on data analysis, predictive modeling, visualization, and cloud-based application development.
+## Featured projects
 
-🎯 **Career goal:** Seeking co-op and internship opportunities in Data Analytics, Business Analytics, Machine Learning, and Software Development.
+| Project | Engineering work and technologies |
+| --- | --- |
+| **[SupportIQ — AI-assisted customer support](https://github.com/vishusinghsohi/SupportIQ-Portfolio)** | React/TypeScript + FastAPI application with ticket lifecycle, advisory ML triage, human review, PostgreSQL/pgvector, Docker, tests, and deployment documentation. [Case study](https://github.com/vishusinghsohi/SupportIQ-Portfolio/blob/main/docs/portfolio-case-study.md). |
+| **[Halifax Weather Data Pipeline](https://github.com/vishusinghsohi/weather-pipeline)** | Automated API → Python/dlt → BigQuery → dbt workflow with SQL transformation, data quality tests, retries, and [successful scheduled GitHub Actions runs](https://github.com/vishusinghsohi/weather-pipeline/actions). |
+| **[Fraud Detection Using Machine Learning](https://github.com/vishusinghsohi/Fraud_Detection)** | Python/scikit-learn fraud classifier evaluated on an imbalanced transaction dataset, with a Streamlit interface and documented precision–recall limitations. |
+| **[Customer Shopping Behavior Analysis](https://github.com/vishusinghsohi/customer_behavior_analysis)** | Exploratory analytics, SQL analysis, and Power BI reporting for customer purchasing behavior. |
 
-📚 **Currently learning:** Advanced SQL, Machine Learning, Data Visualization, Cloud Technologies, and Business Intelligence.
+## Technical skills used in projects
 
-## 🌐 Connect With Me
+- **Languages:** Python, SQL, C++, TypeScript, JavaScript
+- **Data & BI:** Pandas, NumPy, BigQuery, PostgreSQL, dbt, Power BI
+- **Software & ML:** FastAPI, React, scikit-learn, Streamlit, REST APIs
+- **Engineering workflow:** Git, GitHub Actions, Docker, testing, API integration
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/vishusohi)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vishusohi5456@gmail.com)
+## What I'm working on
 
-## 💻 Tech Stack
+- Deepening independent Python, SQL, debugging, and system design skills.
+- Expanding the Weather Pipeline toward historical data, containerization, and cloud analytics.
+- Improving documentation and deployment evidence so projects can be inspected and reproduced.
 
-### Programming & Data Analysis
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-
-### Machine Learning & Visualization
-
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
-
-### Databases & Cloud
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
-
-### Development Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-
-## 📚 Areas of Learning & Interest
-
-- Data Analysis and Exploratory Data Analysis (EDA)
-- SQL and Database Management
-- Machine Learning and Predictive Analytics
-- Data Visualization and Business Intelligence
-- Cloud Application Deployment
-- Software Engineering and Problem Solving
-- Computer Networking and Cybersecurity
-
-## 🚀 Featured Repositories
-
-- [Fraud Detection Using Machine Learning](https://github.com/vishusinghsohi/Fraud_Detection)
-- [Customer Shopping Behavior Analysis](https://github.com/vishusinghsohi/customer_behavior_analysis)
-
-## 🤝 Let's Connect
-
-I'm interested in learning from other developers and data professionals, exploring new technologies, and contributing to meaningful projects.
+**Explore the repositories above for source code, architecture diagrams, implementation notes, and known limitations.**
